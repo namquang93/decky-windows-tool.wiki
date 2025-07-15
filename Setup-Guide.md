@@ -23,3 +23,14 @@ For Action, choose Start a Program and select the decky loader console headless:
 <img alt="image" src="https://github.com/user-attachments/assets/f79ac9c0-76d8-4527-afa7-1a56137a1444" />
 
 Finally save it.
+
+Now double click to it to further edit it. Make sure to enable Run with highest privilegs:
+
+<img alt="image" src="https://github.com/user-attachments/assets/72b2015f-6603-43a9-bba5-90188d359aae" />
+
+And make sure to disable the options that might prevent the task to run:
+
+<img alt="image" src="https://github.com/user-attachments/assets/979049b0-b357-4008-bc59-bf636632bc51" />
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/b5755876-4f3b-48f0-adce-b71153c9f758" />

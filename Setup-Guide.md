@@ -1,3 +1,7 @@
+## Install HWInfo and Rivatuner Statistics Server
+
+This tool requires [HWInfo](https://www.hwinfo.com/) and [RTSS](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/); make sure to install them first, and set them to automatically start with the device.
+
 ## Install Decky Loader for Windows
 
 Download and install this: https://github.com/ACCESS-DENIIED/Decky-Loader-For-Windows

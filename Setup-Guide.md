@@ -38,3 +38,11 @@ And make sure to disable the options that might prevent the task to run:
 
 
 <img alt="image" src="https://github.com/user-attachments/assets/b5755876-4f3b-48f0-adce-b71153c9f758" />
+
+### Install DeckyWindowsTool plugin
+
+To install the plugin, simply unzip the release into the `%USERPROFILE%/homebrew/plugins` (you can open this folder by pressing Windows + R and paste that path into the run)
+
+<img width="576" height="348" alt="open_decky_plugins" src="https://github.com/user-attachments/assets/23bed4db-79c6-463d-a5e3-f12febb1a1cb" />
+
+<img width="791" height="247" alt="extract_decky_windows_tool" src="https://github.com/user-attachments/assets/5076c116-c326-4cb3-ae40-a91f2d449b8c" />
